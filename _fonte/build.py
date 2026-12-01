@@ -52,7 +52,7 @@ def topo(ativo):
 <header class="topo">
 <div class="wrap topo-in">
 <button class="ico so-mobile" type="button" data-menu aria-label="Abrir menu">{I["menu"]}</button>
-<a class="logo" href="index.html" aria-label="Boutique Michele Arantes, início"><img src="assets/img/logo.png" alt="Boutique Michele Arantes" width="900" height="355"></a>
+<a class="logo" href="index.html" aria-label="Boutique Michele Arantes, início"><img src="assets/img/logo.png" alt="Boutique Michele Arantes" width="900" height="232"></a>
 <nav class="nav" aria-label="Categorias">{nav}</nav>
 <div class="icones">
 <a class="ico so-desktop" href="#" data-demo="A busca usa o mesmo sistema da Tamanduá Gigante." aria-label="Buscar">{I["busca"]}</a>
@@ -75,7 +75,7 @@ def topo(ativo):
 def rodape():
     return f'''<footer class="rodape">
 <div class="wrap rodape-in">
-<div class="rodape-col"><img src="assets/img/logo-creme.png" alt="Boutique Michele Arantes" style="height:56px;width:auto"><span style="margin-top:8px">Moda feminina, lingerie, bolsas e tênis. Pronta entrega e envio para todo o Brasil.</span></div>
+<div class="rodape-col"><img src="assets/img/logo-creme.png" alt="Boutique Michele Arantes" width="900" height="232" style="height:56px;width:auto;max-width:100%;align-self:flex-start;object-fit:contain"><span style="margin-top:8px">Moda feminina, lingerie, bolsas e tênis. Pronta entrega e envio para todo o Brasil.</span></div>
 <div class="rodape-col"><b>Loja</b><a href="categoria.html?c=todas">Novidades</a><a href="categoria.html?c=moda">Moda Feminina</a><a href="categoria.html?c=ofertas">Ofertas</a></div>
 <div class="rodape-col"><b>Ajuda</b><a href="atendimento.html">Formas de pagamento</a><a href="atendimento.html">Envio e prazos</a><a href="atendimento.html">Trocas e devoluções</a><a href="#" data-demo="{WHATS_MSG}">WhatsApp</a></div>
 <div class="rodape-col"><b>Pagamento</b><div class="pags"><span>Pix</span><span>Visa</span><span>Master</span><span>Elo</span><span>Amex</span><span>Boleto</span></div><span style="margin-top:8px">Atendimento <span class="ph">[HORÁRIO]</span></span></div>
