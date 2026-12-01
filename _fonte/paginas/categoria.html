@@ -1,0 +1,43 @@
+<div class="wrap" style="padding-bottom:24px">
+<nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span id="cat-trilha">Moda Feminina</span></nav>
+<div class="cat-cab">
+<div><h1 class="serif" id="cat-titulo">Moda Feminina</h1><p class="muted" id="total" aria-live="polite" style="margin-top:6px"></p></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+<button type="button" class="btn btn-claro abrir-filtros" aria-expanded="false" aria-controls="filtros" style="min-height:44px">Filtrar</button>
+<label style="display:flex;align-items:center;gap:10px;font-size:15px">Ordenar por <select class="select" id="ordem"><option value="recentes">Mais recentes</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option></select></label>
+</div>
+</div>
+
+<div class="cat-corpo">
+<aside class="filtros" id="filtros" aria-label="Filtros">
+<fieldset><legend>Disponibilidade</legend><label class="check"><input type="checkbox" id="so-pronta">Só pronta entrega</label></fieldset>
+<fieldset><legend>Tamanho</legend><div class="chips">
+<button type="button" class="chip" data-f="tam" data-v="P">P</button><button type="button" class="chip" data-f="tam" data-v="M">M</button><button type="button" class="chip" data-f="tam" data-v="G">G</button><button type="button" class="chip" data-f="tam" data-v="GG">GG</button>
+</div></fieldset>
+<fieldset><legend>Numeração (tênis)</legend><div class="chips">
+<button type="button" class="chip" data-f="num" data-v="34">34</button><button type="button" class="chip" data-f="num" data-v="35">35</button><button type="button" class="chip" data-f="num" data-v="36">36</button><button type="button" class="chip" data-f="num" data-v="37">37</button><button type="button" class="chip" data-f="num" data-v="38">38</button><button type="button" class="chip" data-f="num" data-v="39">39</button>
+</div></fieldset>
+<fieldset><legend>Cor</legend><div class="chips" style="gap:12px">
+<button type="button" class="bolinha" data-f="cor" data-v="Preto" aria-label="Preto" title="Preto" style="background:#111111"></button>
+<button type="button" class="bolinha" data-f="cor" data-v="Creme" aria-label="Creme" title="Creme" style="background:#EFE6D6"></button>
+<button type="button" class="bolinha" data-f="cor" data-v="Caramelo" aria-label="Caramelo" title="Caramelo" style="background:#9A5B2E"></button>
+<button type="button" class="bolinha" data-f="cor" data-v="Nude" aria-label="Nude" title="Nude" style="background:#D9B79A"></button>
+</div></fieldset>
+<fieldset><legend>Marca</legend>
+<label class="check"><input type="checkbox" data-fm value="Michele Arantes">Michele Arantes</label>
+<label class="check"><input type="checkbox" data-fm value="Marca parceira">Marca parceira</label>
+<label class="check"><input type="checkbox" data-fm value="Marca de tênis">Marca de tênis</label>
+</fieldset>
+<button type="button" class="btn btn-claro btn-bloco" data-limpar style="margin-top:8px;min-height:44px">Limpar filtros</button>
+</aside>
+
+<section class="cat-lista" aria-label="Produtos">
+<div class="vazio" id="vazio" hidden>
+<h2 class="serif" style="font-size:32px">Nenhuma peça com esses filtros</h2>
+<p class="muted">Tente outro tamanho ou cor, ou fale com a gente: pode ser que chegue em breve.</p>
+<button type="button" class="btn" data-limpar>Limpar filtros</button>
+</div>
+<div class="grade" id="lista"></div>
+</section>
+</div>
+</div>

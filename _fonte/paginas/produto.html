@@ -1,0 +1,66 @@
+<div class="wrap" id="produto" style="padding-bottom:24px">
+<nav class="trilha" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><a href="categoria.html?c=moda">Moda Feminina</a><span aria-hidden="true">/</span><span>Vestidos</span></nav>
+<div class="prod">
+<div class="galeria">
+<div class="miniaturas">
+<button type="button" aria-pressed="true" aria-label="Foto de frente" data-src="assets/img/vestido.jpg"><img src="assets/img/vestido.jpg" alt=""></button>
+<button type="button" aria-pressed="false" aria-label="Foto de costas" data-src="assets/img/vestido-costas.jpg"><img src="assets/img/vestido-costas.jpg" alt=""></button>
+<button type="button" aria-pressed="false" aria-label="Detalhe do tecido" data-src="assets/img/cat-moda.jpg"><img src="assets/img/cat-moda.jpg" alt=""></button>
+</div>
+<img class="foto-grande" id="foto-grande" src="assets/img/vestido.jpg" alt="Foto de frente" width="492" height="634">
+</div>
+
+<div class="prod-info">
+<div style="display:flex;flex-direction:column;gap:10px">
+<span class="etq etq-escura" style="position:static;align-self:flex-start">Pronta entrega</span>
+<h1 class="serif">Vestido Texturizado Elegante</h1>
+<span class="muted" style="font-size:14px">Michele Arantes · Ref. <span class="ph">[REF]</span></span>
+</div>
+<div style="display:flex;flex-direction:column;gap:4px">
+<span class="preco-grande preco-varejo">R$ 319,90</span>
+<span class="preco-grande preco-atacado"><span class="ph">[PREÇO ATACADO]</span></span>
+<span class="muted preco-varejo">ou 6x de R$ 53,32 sem juros · <span class="ph">[N]%</span> de desconto no Pix</span>
+<span class="muted preco-atacado">Preço de atacado, pedido mínimo de <span class="ph">[QTD MÍNIMA]</span> peças na loja toda</span>
+<a href="atacado.html" class="preco-varejo" style="margin-top:8px;font-size:15px">Lojista? Preço de atacado a partir de <span class="ph">[QTD MÍNIMA]</span> peças</a>
+</div>
+<div class="linha-dourada"></div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<span>Cor: <b id="cor-nome" style="font-weight:600">Preto</b></span>
+<div style="display:flex;gap:12px">
+<button type="button" class="bolinha" data-cor="Preto" aria-label="Preto" aria-pressed="true" style="background:#111111"></button>
+<button type="button" class="bolinha" data-cor="Creme" aria-label="Creme" aria-pressed="false" style="background:#EFE6D6"></button>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span>Tamanho<b id="tam-nome" style="font-weight:600"></b></span><a href="#medidas" style="font-size:14px">Guia de tamanhos</a></div>
+<div class="tamanhos"><button type="button" class="tam" data-tam="P" aria-pressed="false">P</button><button type="button" class="tam" data-tam="M" aria-pressed="false">M</button><button type="button" class="tam" data-tam="G" aria-pressed="false">G</button><button type="button" class="tam" disabled aria-label="GG, esgotado">GG</button></div>
+<span id="estoque" class="muted" style="font-size:14px" aria-live="polite"></span>
+</div>
+<div style="display:flex;align-items:center;gap:16px"><span>Quantidade</span><div class="qtd"><button type="button" id="menos" aria-label="Diminuir quantidade">−</button><span id="qtd" aria-live="polite">1</span><button type="button" id="mais" aria-label="Aumentar quantidade">+</button></div></div>
+<div style="display:flex;flex-direction:column;gap:10px">
+<button type="button" class="btn btn-bloco" data-add style="min-height:54px">Escolha o tamanho</button>
+<a class="btn btn-claro btn-bloco" href="#" data-demo="{{whatsmsg}}" style="min-height:54px">{{whats}}Comprar pelo WhatsApp</a>
+</div>
+<div class="frete">
+<label for="cep" style="font-weight:500">Calcule o frete</label>
+<div class="frete-linha"><input id="cep" inputmode="numeric" autocomplete="postal-code" placeholder="Digite seu CEP" maxlength="9"><button type="button" class="btn" id="calc-frete" style="min-height:46px;padding:0 18px">Calcular</button></div>
+<span id="frete-res" class="muted" style="font-size:14px" aria-live="polite"></span>
+</div>
+<div>
+<details open><summary>Descrição</summary><p>Vestido midi em tecido texturizado, alças largas, decote reto e cinto fino. <span class="ph">[COMPOSIÇÃO DO TECIDO]</span>. <span class="ph">[CUIDADOS DE LAVAGEM]</span>.</p></details>
+<details id="medidas"><summary>Medidas por tamanho</summary><p><span class="ph">[TABELA DE MEDIDAS: busto, cintura, quadril e comprimento]</span></p></details>
+<details><summary>Envio e trocas</summary><p>Peça de pronta entrega, postada em até <span class="ph">[N]</span> dias úteis. Primeira troca em até <span class="ph">[N]</span> dias. <a href="atendimento.html">Ver condições</a></p></details>
+</div>
+</div>
+</div>
+
+<section class="secao">
+<div class="titulo-linha"><h2 class="serif">Complete o look</h2></div>
+<div class="combina">
+<article><img src="assets/img/card-bolsa.jpg" alt="Bolsa Tiracolo com Detalhe Dourado" loading="lazy"><div class="combina-txt"><a href="produto.html" style="text-decoration:none;font-size:17px">Bolsa Tiracolo com Detalhe Dourado</a><b style="font-size:18px">R$ 349,90</b><span class="muted" style="font-size:14px">Caramelo · tamanho único</span><button type="button" class="btn-mini" data-look="Bolsa Tiracolo com Detalhe Dourado" aria-pressed="false">Adicionar ao look</button></div></article>
+<article><img src="assets/img/card-tenis.jpg" alt="Tênis Casual Comfort" loading="lazy"><div class="combina-txt"><a href="produto.html" style="text-decoration:none;font-size:17px">Tênis Casual Comfort</a><b style="font-size:18px">R$ 269,90</b><span class="muted" style="font-size:14px">Creme · numeração 34 a 39</span><button type="button" class="btn-mini" data-look="Tênis Casual Comfort" aria-pressed="false">Adicionar ao look</button></div></article>
+</div>
+</section>
+</div>
+<div class="barra-compra"><a class="btn btn-claro" href="#" data-demo="{{whatsmsg}}" aria-label="Comprar pelo WhatsApp" style="flex:0 0 52px;padding:0">{{whats}}</a><button type="button" class="btn" data-add>Escolha o tamanho</button></div>
+<script>document.body.classList.add('tem-barra-compra');</script>

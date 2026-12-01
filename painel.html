@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Painel: editar produto | Michele Arantes</title>
+<meta name="description" content="Prévia do painel administrativo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111111">
+<meta property="og:title" content="Painel: editar produto | Michele Arantes">
+<meta property="og:description" content="Prévia do painel administrativo.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="adm">
+<nav class="adm-menu" aria-label="Menu do painel">
+<img src="assets/img/logo-creme.png" alt="Michele Arantes" style="height:40px;width:auto;align-self:flex-start;margin:0 14px 20px">
+<a href="painel.html">Início</a><a href="painel.html">Pedidos</a>
+<a href="painel.html" aria-current="page">Produtos</a>
+<a href="painel.html">Categorias</a><a href="painel.html">Looks completos <span class="novo">NOVO</span></a>
+<a href="painel.html">Lojistas do atacado <span class="novo">NOVO</span></a>
+<a href="painel.html">Banners da home</a><a href="painel.html">Seções da home</a><a href="painel.html">Faixa de avisos</a><a href="painel.html">Configurações</a>
+<a href="index.html" style="margin-top:16px;border-top:1px solid #2E2A26;padding-top:12px">Voltar para a loja</a>
+</nav>
+<main class="adm-corpo">
+<div style="background:var(--areia);border:1px solid var(--linha);padding:12px 16px;font-size:14px;margin-bottom:20px">Prévia do painel. É o mesmo painel da Tamanduá Gigante, com o visual da Michele; o que tem a etiqueta <span class="novo">NOVO</span> não existe hoje no sistema.</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px">
+<div><span class="muted" style="font-size:13px">Produtos / Editar</span><h1 class="serif" style="font-size:34px;margin-top:2px">Vestido Texturizado Elegante</h1></div>
+<div style="display:flex;gap:8px"><a class="btn btn-claro" href="produto.html" style="min-height:42px;padding:0 16px">Ver na loja</a><button type="button" class="btn" data-demo="Protótipo: no sistema real, este botão salva o produto." style="min-height:42px;padding:0 20px">Salvar produto</button></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start">
+<div style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<section class="box"><h2>Dados do produto</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px">
+<label class="campo inteiro">Nome<input value="Vestido Texturizado Elegante"></label>
+<label class="campo">Categoria<select><option>Moda Feminina / Vestidos</option><option>Lingerie</option><option>Bolsas</option><option>Tênis</option></select></label>
+<label class="campo">Marca<input value="Michele Arantes"></label>
+<label class="campo">Referência<input placeholder="[REF]"></label>
+</div></section>
+<section class="box"><h2>Grade e estoque <span class="novo">NOVO</span></h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px" role="group" aria-label="Tipo de grade">
+<button type="button" class="chip" aria-pressed="true">Tamanho P a GG</button><button type="button" class="chip" aria-pressed="false">Numeração 34 a 39</button><button type="button" class="chip" aria-pressed="false">Tamanho único</button>
+</div>
+<div style="overflow-x:auto"><table class="tabela">
+<thead><tr><th>Cor</th><th>P</th><th>M</th><th>G</th><th>GG</th><th>Total</th></tr></thead>
+<tbody>
+<tr><td>Preto</td><td><input value="4" aria-label="Preto P"></td><td><input value="2" aria-label="Preto M"></td><td><input value="1" aria-label="Preto G"></td><td><input value="0" aria-label="Preto GG"></td><td><b>7</b></td></tr>
+<tr><td>Creme</td><td><input value="3" aria-label="Creme P"></td><td><input value="3" aria-label="Creme M"></td><td><input value="2" aria-label="Creme G"></td><td><input value="1" aria-label="Creme GG"></td><td><b>9</b></td></tr>
+</tbody></table></div>
+<span class="muted" style="font-size:13px">Com estoque zerado, o tamanho aparece riscado na loja. Com 1 peça, a loja mostra "Última peça".</span>
+</section>
+<section class="box"><h2>Combina com <span class="novo">NOVO</span></h2>
+<span class="muted" style="font-size:13px">Aparece em "Complete o look" na página do produto.</span>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<span style="display:flex;align-items:center;gap:10px;border:1px solid var(--linha-forte);background:#fff;padding:6px 12px 6px 6px;font-size:14px"><img src="assets/img/card-bolsa.jpg" alt="" style="width:40px;height:40px;object-fit:cover">Bolsa Tiracolo com Detalhe Dourado</span>
+<span style="display:flex;align-items:center;gap:10px;border:1px solid var(--linha-forte);background:#fff;padding:6px 12px 6px 6px;font-size:14px"><img src="assets/img/card-tenis.jpg" alt="" style="width:40px;height:40px;object-fit:cover">Tênis Casual Comfort</span>
+<button type="button" class="chip" style="border-style:dashed;min-height:52px">Adicionar peça</button>
+</div></section>
+</div>
+<div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<section class="box"><h2>Preços</h2>
+<label class="campo">Preço no varejo<input value="319,90"></label>
+<label class="campo">Preço promocional<input placeholder="Vazio se não estiver em oferta"></label>
+<div style="border-top:1px solid var(--linha);padding-top:14px;display:flex;flex-direction:column;gap:12px">
+<span style="display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600">Atacado <span class="novo">NOVO</span></span>
+<label class="campo">Preço no atacado<input placeholder="[PREÇO ATACADO]"></label>
+<span class="muted" style="font-size:13px">Só aparece para lojistas aprovados. O pedido mínimo vale para a loja toda e fica em Configurações.</span>
+</div></section>
+<section class="box"><h2>Disponibilidade <span class="novo">NOVO</span></h2>
+<label class="check"><input type="radio" name="d" checked>Pronta entrega</label>
+<label class="check"><input type="radio" name="d">Sob encomenda, prazo de <input aria-label="Dias" placeholder="[N]" style="width:52px;height:32px;border:1px solid var(--linha-forte);padding:0 6px"> dias</label>
+</section>
+<section class="box"><h2>Onde aparece</h2>
+<label class="check"><input type="checkbox" checked>Novidades da semana</label>
+<label class="check"><input type="checkbox">Ofertas</label>
+<label class="check"><input type="checkbox" checked>Look completo da home</label>
+</section>
+</div>
+</div>
+</main>
+</div>
+<div class="demo"><button type="button" aria-expanded="false" aria-controls="demo-lista">Telas da apresentação</button>
+<div class="demo-lista" id="demo-lista"><small>Protótipo Michele Arantes</small><a href="index.html">Início</a><a href="categoria.html?c=moda">Categoria com filtros</a><a href="produto.html">Produto</a><a href="atacado.html">Atacado</a><a href="atendimento.html">Pagamento, envio e trocas</a><a href="painel.html" aria-current="page">Painel: editar produto</a></div></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
