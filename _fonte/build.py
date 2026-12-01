@@ -39,7 +39,7 @@ def head(title, desc):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=4">
 </head>
 '''
 
@@ -113,11 +113,11 @@ for arq, (title, desc, ativo) in PAGINAS.items():
     corpo = (BODIES / arq).read_text(encoding="utf-8")
     for k, v in I.items(): corpo = corpo.replace("{{" + k + "}}", v)
     corpo = corpo.replace("{{whatsmsg}}", WHATS_MSG)
-    html = head(title, desc) + "<body>\n" + topo(ativo) + '<main id="conteudo">\n' + corpo + "</main>\n" + rodape() + barra(ativo) + demo(arq) + '<script src="assets/js/app.js"></script>\n</body>\n</html>\n'
+    html = head(title, desc) + "<body>\n" + topo(ativo) + '<main id="conteudo">\n' + corpo + "</main>\n" + rodape() + barra(ativo) + demo(arq) + '<script src="assets/js/app.js?v=4"></script>\n</body>\n</html>\n'
     (OUT / arq).write_text(html, encoding="utf-8")
 
 # painel: layout próprio
 corpo = (BODIES / "painel.html").read_text(encoding="utf-8")
-html = head("Painel: editar produto | Michele Arantes", "Prévia do painel administrativo.") + "<body>\n" + corpo + demo("painel.html") + '<script src="assets/js/app.js"></script>\n</body>\n</html>\n'
+html = head("Painel: editar produto | Michele Arantes", "Prévia do painel administrativo.") + "<body>\n" + corpo + demo("painel.html") + '<script src="assets/js/app.js?v=4"></script>\n</body>\n</html>\n'
 (OUT / "painel.html").write_text(html, encoding="utf-8")
 print("ok")
