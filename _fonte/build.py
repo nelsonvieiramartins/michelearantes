@@ -15,6 +15,7 @@ I = {
  "casa": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4v-9Z"/></svg>',
  "grade": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="6" height="6"/><rect x="14" y="4" width="6" height="6"/><rect x="4" y="14" width="6" height="6"/><rect x="14" y="14" width="6" height="6"/></svg>',
  "caixa": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h18v12H3z"/><path d="M8 8V5h8v3"/></svg>',
+ "etiqueta": '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg>',
  "seta": '<span aria-hidden="true">→</span>',
 }
 WHATS_MSG = "Na versão final, este botão abre o WhatsApp da loja."
@@ -45,16 +46,14 @@ def head(title, desc):
 def topo(ativo):
     nav = "".join(
         f'<a href="categoria.html?c={c}" data-c="{c}"{" class=\"oferta\"" if c=="ofertas" else ""}>{n}</a>' for c, n in NAV)
-    atacado_cur = ' aria-current="page"' if ativo == "atacado" else ""
     gav = "".join(f'<a href="categoria.html?c={c}" data-c="{c}">{n}</a>' for c, n in NAV)
     return f'''<a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
-<div class="faixa"><span>Pronta entrega</span><i aria-hidden="true">·</i><span>Enviamos para todo o Brasil</span><i class="extra" aria-hidden="true">·</i><span class="extra">Varejo e atacado</span></div>
+<div class="faixa"><span>Pronta entrega</span><i aria-hidden="true">·</i><span>Enviamos para todo o Brasil</span><i class="extra" aria-hidden="true">·</i><span class="extra">Pix ou 6x sem juros</span></div>
 <header class="topo">
 <div class="wrap topo-in">
 <button class="ico so-mobile" type="button" data-menu aria-label="Abrir menu">{I["menu"]}</button>
 <a class="logo" href="index.html" aria-label="Boutique Michele Arantes, início"><img src="assets/img/logo.png" alt="Boutique Michele Arantes" width="900" height="355"></a>
 <nav class="nav" aria-label="Categorias">{nav}</nav>
-<div class="modo" role="group" aria-label="Tipo de compra"><button type="button" data-modo="varejo" aria-pressed="true">VAREJO</button><button type="button" data-modo="atacado" aria-pressed="false">ATACADO</button></div>
 <div class="icones">
 <a class="ico so-desktop" href="#" data-demo="A busca usa o mesmo sistema da Tamanduá Gigante." aria-label="Buscar">{I["busca"]}</a>
 <a class="ico so-desktop" href="#" data-demo="Entrar, cadastro e Minha conta usam o mesmo sistema da Tamanduá Gigante." aria-label="Minha conta">{I["conta"]}</a>
@@ -62,14 +61,11 @@ def topo(ativo):
 </div>
 </div>
 </header>
-<div class="modo-mobile"><div class="modo" role="group" aria-label="Tipo de compra"><button type="button" data-modo="varejo" aria-pressed="true">VAREJO</button><button type="button" data-modo="atacado" aria-pressed="false">ATACADO</button></div></div>
-<div class="aviso-atacado">Você está vendo os <b>preços de atacado</b>. Pedido mínimo de <span class="ph">[QTD MÍNIMA]</span> peças. <a href="atacado.html">Como funciona o atacado</a></div>
 <div class="gaveta" id="gaveta">
 <div class="gaveta-fundo" data-menu></div>
 <nav class="gaveta-painel" aria-label="Menu">
 <div class="gaveta-topo"><img src="assets/img/logo.png" alt="" style="height:36px;width:auto"><button class="ico" type="button" data-menu aria-label="Fechar menu">{I["fechar"]}</button></div>
 {gav}
-<a href="atacado.html"{atacado_cur}>Atacado para lojistas</a>
 <a href="atendimento.html">Pagamento, envio e trocas</a>
 <a href="#" data-demo="{WHATS_MSG}">Falar no WhatsApp</a>
 </nav>
@@ -79,8 +75,8 @@ def topo(ativo):
 def rodape():
     return f'''<footer class="rodape">
 <div class="wrap rodape-in">
-<div class="rodape-col"><img src="assets/img/logo-creme.png" alt="Boutique Michele Arantes" style="height:56px;width:auto"><span style="margin-top:8px">Moda feminina, lingerie, bolsas e tênis. Varejo e atacado com envio para todo o Brasil.</span></div>
-<div class="rodape-col"><b>Loja</b><a href="categoria.html?c=todas">Novidades</a><a href="categoria.html?c=moda">Moda Feminina</a><a href="categoria.html?c=ofertas">Ofertas</a><a href="atacado.html">Atacado</a></div>
+<div class="rodape-col"><img src="assets/img/logo-creme.png" alt="Boutique Michele Arantes" style="height:56px;width:auto"><span style="margin-top:8px">Moda feminina, lingerie, bolsas e tênis. Pronta entrega e envio para todo o Brasil.</span></div>
+<div class="rodape-col"><b>Loja</b><a href="categoria.html?c=todas">Novidades</a><a href="categoria.html?c=moda">Moda Feminina</a><a href="categoria.html?c=ofertas">Ofertas</a></div>
 <div class="rodape-col"><b>Ajuda</b><a href="atendimento.html">Formas de pagamento</a><a href="atendimento.html">Envio e prazos</a><a href="atendimento.html">Trocas e devoluções</a><a href="#" data-demo="{WHATS_MSG}">WhatsApp</a></div>
 <div class="rodape-col"><b>Pagamento</b><div class="pags"><span>Pix</span><span>Visa</span><span>Master</span><span>Elo</span><span>Amex</span><span>Boleto</span></div><span style="margin-top:8px">Atendimento <span class="ph">[HORÁRIO]</span></span></div>
 </div>
@@ -93,13 +89,13 @@ def barra(ativo):
     return f'''<nav class="barra-inferior" aria-label="Navegação principal">
 <a href="index.html"{cur("inicio")}>{I["casa"]}Início</a>
 <a href="categoria.html?c=todas"{cur("categoria")}>{I["grade"]}Categorias</a>
-<a href="atacado.html"{cur("atacado")}>{I["caixa"]}Atacado</a>
+<a href="categoria.html?c=ofertas">{I["etiqueta"]}Ofertas</a>
 <a href="#" data-demo="{WHATS_MSG}">{I["whats"].replace('18','22')}WhatsApp</a>
 <a href="#" data-sacola-link>{I["sacola"]}Sacola</a>
 </nav>
 '''
 
-TELAS = [("index.html","Início"),("categoria.html?c=moda","Categoria com filtros"),("produto.html","Produto"),("atacado.html","Atacado"),("atendimento.html","Pagamento, envio e trocas"),("painel.html","Painel: editar produto")]
+TELAS = [("index.html","Início"),("categoria.html?c=moda","Categoria com filtros"),("produto.html","Produto"),("atendimento.html","Pagamento, envio e trocas"),("painel.html","Painel: editar produto")]
 def demo(arquivo):
     links = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h.split("?")[0]==arquivo else ""}>{n}</a>' for h, n in TELAS)
     return f'''<div class="demo"><button type="button" aria-expanded="false" aria-controls="demo-lista">Telas da apresentação</button>
@@ -107,10 +103,9 @@ def demo(arquivo):
 '''
 
 PAGINAS = {
- "index.html": ("Boutique Michele Arantes | Moda, lingerie e acessórios", "Moda feminina, lingerie, bolsas e tênis com pronta entrega. Varejo e atacado, envio para todo o Brasil.", "inicio"),
+ "index.html": ("Boutique Michele Arantes | Moda, lingerie e acessórios", "Moda feminina, lingerie, bolsas e tênis com pronta entrega e envio para todo o Brasil.", "inicio"),
  "categoria.html": ("Moda Feminina | Michele Arantes", "Catálogo com filtros por tamanho, numeração, cor, marca e disponibilidade.", "categoria"),
  "produto.html": ("Vestido Texturizado Elegante | Michele Arantes", "Vestido midi texturizado preto, pronta entrega.", "categoria"),
- "atacado.html": ("Atacado para lojistas | Michele Arantes", "Compre no atacado: pedido mínimo, preço de atacado e atendimento exclusivo.", "atacado"),
  "atendimento.html": ("Pagamento, envio e trocas | Michele Arantes", "Formas de pagamento, envio para todo o Brasil, trocas e atendimento pelo WhatsApp.", ""),
 }
 

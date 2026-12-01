@@ -16,19 +16,6 @@
     clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('on'); }, 2600);
   }
 
-  /* modo varejo / atacado, lembrado entre páginas */
-  function aplicarModo(m) {
-    document.body.classList.toggle('modo-atacado', m === 'atacado');
-    $$('[data-modo]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.modo === m)); });
-  }
-  aplicarModo(ler('ma-modo') || 'varejo');
-  $$('[data-modo]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      guardar('ma-modo', b.dataset.modo); aplicarModo(b.dataset.modo);
-      if (b.dataset.modo === 'atacado') toast('Mostrando preços de atacado. Na versão final, só para lojistas aprovados.');
-    });
-  });
-
   /* sacola */
   function contar(n) {
     var total = (parseInt(ler('ma-sacola') || '0', 10) || 0) + (n || 0);
@@ -91,8 +78,7 @@
       '<img src="' + P + p.img + '" alt="' + p.nome + '" loading="lazy" width="400" height="500">' + etq + '</a>' +
       '<a class="card-nome" href="produto.html">' + p.nome + '</a>' +
       '<span class="card-grade">' + p.marca + ' · ' + grade + '</span>' +
-      '<span><span class="card-preco preco-varejo">' + p.preco + '</span><span class="card-preco preco-atacado"><span class="ph">[PREÇO ATACADO]</span></span> ' +
-      '<span class="card-sub preco-varejo">ou 6x sem juros</span><span class="card-sub preco-atacado">mín. <span class="ph">[QTD]</span> peças</span></span></article>';
+      '<span><span class="card-preco">' + p.preco + '</span> <span class="card-sub">ou 6x sem juros</span></span></article>';
   }
 
   var lista = $('#lista');

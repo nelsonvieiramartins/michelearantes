@@ -2,7 +2,9 @@
 
 Versão navegável e responsiva da loja Boutique Michele Arantes, montada sobre a estrutura da loja Tamanduá Gigante.
 
-Páginas: início, categoria com filtros, produto, atacado, pagamento/envio/trocas e uma prévia do painel (editar produto).
+Páginas: início, categoria com filtros, produto, pagamento/envio/trocas e uma prévia do painel (editar produto).
+
+O atacado está fora desta apresentação, que mostra só o varejo. A página e os textos estão guardados em `_fonte/guardado/` para voltar depois.
 
 - Site estático: HTML, CSS e JavaScript, sem dependências e sem etapa de build para publicar.
 - Textos entre colchetes, como `[QTD MÍNIMA]`, são informações que ainda faltam da cliente.
